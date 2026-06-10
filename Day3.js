@@ -15,12 +15,10 @@ root.left.left=new Node(4)
 root.left.right=new Node(5)
 
 
-
-
-
-
 //_____________________________________1. BFS / LEVEL ORDER________________________________
 //_____________________❓ Print all nodes level-wise_____________________________________
+
+
 function levelOrder(root){
     if(!root) return []
 
@@ -41,12 +39,9 @@ function levelOrder(root){
 console.log(levelOrder(root))
 
 
-
-
-
-
-
 //____________________________________LEVEL BY LEVEL OUTPUT__________________________________
+
+
 function levelWise(root){
     if(!root) return []
 
@@ -74,10 +69,9 @@ function levelWise(root){
 console.log(levelWise(root))
 
 
-
-
-
 //_____________________________________HEIGHT OF TREE (DFS)____________________________
+
+
 function height(root){
     if(!root) return 0
 
@@ -87,12 +81,10 @@ function height(root){
 console.log(height(root))
 
 
-
-
-
-
-
 //_____________________________________HEIGHT USING BFS________________________________
+
+
+
 function heightBFS(root){
     if(!root) return 0
 
@@ -118,13 +110,10 @@ function heightBFS(root){
 console.log(heightBFS(root))
 
 
+//_______________________________DIAMETER OF TREE__________________________________
 
 
 
-
-
-
-//____________________________________DIAMETER OF TREE__________________________________
 function diameter(root){
     let max=0
 
@@ -146,14 +135,10 @@ function diameter(root){
 console.log(diameter(root))
 
 
+//_______________________________CHECK BALANCED TREE______________________________
 
 
 
-
-
-
-
-//_________________________________CHECK BALANCED TREE_______________________________
 function isBalanced(node){
 
     function height(node){
@@ -174,11 +159,10 @@ function isBalanced(node){
 console.log(isBalanced(root))
 
 
-
-
-
-
 //____________________________________MIN DEPTH___________________________________
+
+
+
 function minDepth(root){
     if(!root) return 0
 
